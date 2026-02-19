@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Inventario</title>
+    <link rel="stylesheet" href="inventario.css">
+</head>
+<body>
+    <div id="notificacion" class="toast"></div>
+
+    <div class="contenedor-formulario">
+        <h2>Agregar Nuevo Producto</h2>
+        <form id="formularioProducto">
+            <div class="grupo-input">
+                <label for="codigo">Código del Producto:</label>
+                <input type="text" id="codigo" required>
+            </div>
+            
+            <div class="grupo-input">
+                <label for="nombre">Nombre de la Prenda:</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div class="grupo-input">
+                <label for="talla">Talla:</label>
+                <input type="text" id="talla" required>
+            </div>
+
+            <div class="grupo-input">
+                <label for="cantidad">Cantidad en Stock:</label>
+                <input type="number" id="cantidad" min="1" required> 
+            </div>
+
+            <div class="grupo-input">
+                <label for="costo">Costo ($):</label>
+                <input type="number" id="costo" step="0.01" min="0.01" required>
+            </div>
+
+            <button type="submit" id="btnGuardar">Guardar en Inventario</button>
+        </form>
+    </div>
+
+    <script src="inventario.js"></script>
+</body>
+</html>
